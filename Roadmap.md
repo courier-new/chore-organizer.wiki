@@ -50,6 +50,7 @@ Last updated: October 13, 2019
 
 | Goal | Date | Status |
 -----|:----:|:-----:
+| As a developer, I have a defined tech stack with which to build the app | 10/20/19 | In progress |
 | As a user, I can log in | 11/01/19 | |
 | As a user, I can define a task and its status | 12/01/19 | |
 | As a user, I can organize my tasks with occurrences and categories | 02/01/20 |
