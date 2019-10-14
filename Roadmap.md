@@ -1,5 +1,3 @@
-# Roadmap
-
 Last updated: October 13, 2019
 
 [images placeholder]
